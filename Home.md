@@ -10,6 +10,15 @@ Welcome to the treefmt wiki!
  includes = ["*.nix"]
 ```
 
+### rust
+
+```
+[formatter.rust]
+command = "rustfmt"
+options = ["--edition", "2018"]
+includes = ["*.rs"]
+```
+
 ### clojure
 
 ```
