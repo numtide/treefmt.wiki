@@ -10,6 +10,23 @@ Welcome to the treefmt wiki!
  includes = ["*.nix"]
 ```
 
+### go
+
+```
+[formatter.golang]
+command = "gofumpt"
+options = ["-w"]
+includes = ["*.go"]
+```
+
+### python
+
+```
+[formatter.python]
+command = "black"
+includes = ["*.py"]
+```
+
 ### rust
 
 ```
