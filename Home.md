@@ -10,6 +10,15 @@ Welcome to the treefmt wiki!
  includes = ["*.nix"]
 ```
 
+### haskell
+
+```
+[formatter.haskell]
+command = "cabal-fmt"
+options = ["--inplace"]
+includes = ["*.cabal"]
+````
+
 ### go
 
 ```
