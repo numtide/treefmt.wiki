@@ -27,7 +27,6 @@ includes = ["*.rs"]
  options = [
    "-euc",
    """
-   cd backend
    clj-kondo --lint "$@"
  """
  ]
