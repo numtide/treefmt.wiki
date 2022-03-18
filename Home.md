@@ -2,6 +2,15 @@ Welcome to the treefmt wiki!
 
 ## Languages
 
+### elm
+
+```
+[formatter.elm]
+command = "elm-format"
+options = ["--yes"]
+includes = ["*.elm"]
+```
+
 ### nix
 
 ```
@@ -18,6 +27,19 @@ command = "cabal-fmt"
 options = ["--inplace"]
 includes = ["*.cabal"]
 ````
+
+```
+[formatter.haskell]
+command = "ormolu"
+options = [
+    "--ghc-opt", "-XBangPatterns",
+    "--ghc-opt", "-XPatternSynonyms",
+    "--ghc-opt", "-XTypeApplications",
+    "--mode", "inplace",
+    "--check-idempotence",
+]
+includes = ["*.hs"]
+```
 
 ### go
 
