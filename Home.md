@@ -154,5 +154,5 @@ runCommandNoCC "treefmt" {
   cd source
   HOME=$TMPDIR treefmt --fail-on-change
   touch $out
-'';
+''
 ```
