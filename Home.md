@@ -135,3 +135,24 @@ done
 ]
 includes = ["*.tf"]
 ```
+
+## Using treefmt in a nix-build
+
+```nix
+{ src # src should point to the project to check the format for
+, runCommandNoCC
+, shfmt
+, rustfmt
+, treefmt
+}:
+runCommandNoCC "treefmt" {
+  # add all your formatters here
+  nativeBuildInputs = [ shfmt rustfmt treefmt ];
+} ''
+  # keep timestamps so that treefmt is able to detect mtime changes
+  cp --no-preserve=mode --preserve=timestamps -r ${src} source
+  cd source
+  HOME=$TMPDIR treefmt --fail-on-change
+  touch $out
+'';
+```
