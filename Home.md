@@ -94,7 +94,8 @@ includes = ["*.rs"]
  shellcheck --external-sources --source-path=SCRIPTDIR "$@"
  # Then format
  shfmt -i 2 -s -w "$@"
-     """
+     """,
+     "--", # bash swallows the second argument when using -c
  ]
  includes = ["*.sh"]
  excludes = []
