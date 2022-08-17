@@ -101,7 +101,9 @@ includes = ["*.sh"]
 excludes = []
 ```
 
-### frontend langs, markdown, and friends (html/css/js etc.)
+### markdown + html/css/js etc.
+
+Any language supported by [Prettier.io](https://prettier.io/) can be grouped together:
 
 ```
 [formatter.prettier]
@@ -119,6 +121,8 @@ includes = [
     "*.ts",
 ]
 ```
+
+Note that Prettier also supports some other languages through the use of plugins. See their documentation for more info.
 
 ### terraform
 
