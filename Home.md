@@ -101,6 +101,8 @@ includes = ["*.sh"]
 excludes = []
 ```
 
+### frontend langs, markdown, and friends (html/css/js etc.)
+
 ```
 [formatter.prettier]
 command = "prettier"
