@@ -14,9 +14,9 @@ includes = ["*.elm"]
 ### nix
 
 ```
- [formatter.nix]
- command = "alejandra"
- includes = ["*.nix"]
+[formatter.nix]
+command = "alejandra"
+includes = ["*.nix"]
 ```
 
 ### haskell
@@ -70,52 +70,52 @@ includes = ["*.rs"]
 ### clojure
 
 ```
- [formatter.clojure]
- command = "sh"
- options = [
-   "-euc",
-   """
-   clj-kondo --lint "$@"
- """
- ]
- includes = ["*.clj"]
+[formatter.clojure]
+command = "sh"
+options = [
+  "-euc",
+  """
+  clj-kondo --lint "$@"
+"""
+]
+includes = ["*.clj"]
 ```
 
 ### shell
 ```
- [formatter.shell]
- command = "sh"
- options = [
-     "-eucx",
-     """
- # This is a bug in treefmt, the script should not be called without arguments
- if [[ $# -le 0 ]]; then exit 0; fi
- # First shellcheck
- shellcheck --external-sources --source-path=SCRIPTDIR "$@"
- # Then format
- shfmt -i 2 -s -w "$@"
-     """,
-     "--", # bash swallows the second argument when using -c
- ]
- includes = ["*.sh"]
- excludes = []
+[formatter.shell]
+command = "sh"
+options = [
+    "-eucx",
+    """
+# This is a bug in treefmt, the script should not be called without arguments
+if [[ $# -le 0 ]]; then exit 0; fi
+# First shellcheck
+shellcheck --external-sources --source-path=SCRIPTDIR "$@"
+# Then format
+shfmt -i 2 -s -w "$@"
+    """,
+    "--", # bash swallows the second argument when using -c
+]
+includes = ["*.sh"]
+excludes = []
 ```
 
 ```
- [formatter.prettier]
- command = "prettier"
- options = ["--write"]
- includes = [
-     "*.css",
-     "*.html",
-     "*.js",
-     "*.json",
-     "*.jsx",
-     "*.md",
-     "*.mdx",
-     "*.scss",
-     "*.ts",
- ]
+[formatter.prettier]
+command = "prettier"
+options = ["--write"]
+includes = [
+    "*.css",
+    "*.html",
+    "*.js",
+    "*.json",
+    "*.jsx",
+    "*.md",
+    "*.mdx",
+    "*.scss",
+    "*.ts",
+]
 ```
 
 ### terraform
