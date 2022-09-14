@@ -160,6 +160,17 @@ done
 includes = ["*.tf"]
 ```
 
+### hcl / terraform
+
+```
+[formatter.hcl]
+command = "hclfmt"
+options = [ 
+  "-w" # write in place
+]
+includes = ["*.hcl", "*.tf"]
+```
+
 ## Using treefmt in a nix-build
 
 ```nix
