@@ -19,6 +19,25 @@ command = "alejandra"
 includes = ["*.nix"]
 ```
 
+Other tool choices: Deadnix as a linter + nixpkgs-fmt.
+
+```
+[formatter.nix]
+command = "sh"
+options = [
+    "-eucx",
+    """
+# First deadnix
+deadnix --edit "$@"
+# Then nixpkgs-fmt
+nixpkgs-fmt "$@"
+    """,
+    "--",
+]
+includes = [ "*.nix" ]
+excludes = ["nix/sources.nix"]
+```
+
 ### haskell
 
 ```
