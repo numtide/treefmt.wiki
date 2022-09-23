@@ -1,6 +1,6 @@
 Welcome to the treefmt wiki!
 
-See also <https://github.com/numtide/treefmt-nix> if you're using Nix.
+Feel free to add more language mappings below. Or if you're using Nix, see also <https://github.com/numtide/treefmt-nix>.
 
 ## Languages
 
