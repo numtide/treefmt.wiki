@@ -1,5 +1,7 @@
 Welcome to the treefmt wiki!
 
+See also <https://github.com/numtide/treefmt-nix> if you're using Nix.
+
 ## Languages
 
 ### elm
