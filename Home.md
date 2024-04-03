@@ -165,6 +165,17 @@ options = [
 includes = ["*.hcl", "*.tf"]
 ```
 
+### cpp
+
+```
+[formatter.cpp]
+command = "clang-format"
+options = [
+  "-i" # in place format
+]
+includes = [ "*.h", "*.cpp" ]
+```
+
 ## Using treefmt in a nix-build
 
 ```nix
